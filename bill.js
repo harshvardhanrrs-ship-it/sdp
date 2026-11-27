@@ -39,6 +39,8 @@ function calculateNetTotal() {
     });
 
     // 3. Compute Tax and Net Total
+    //Updated GST calculation module
+
     const taxAmount = subtotal * TAX_RATE;
     const netTotal = subtotal + taxAmount;
 
